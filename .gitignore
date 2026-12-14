@@ -20,3 +20,4 @@ Thumbs.db
 .idea/
 .vscode/
 .ipynb_checkpoints/
+/exercise/tiny_model_checkpoint.pt
